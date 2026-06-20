@@ -1,0 +1,6 @@
+.idea/
+target/
+Backend/target/
+bloodfinder-frontend/node_modules/
+bloodfinder-frontend/dist/
+*.log
